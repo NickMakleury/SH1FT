@@ -1,146 +1,143 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>preLoader</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,200;0,300;0,400;1,200;1,300&display=swap"
-        rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#22c55e">
+<meta name="description" content="A SH1FT cria sites, sistemas sob medida, lojas online e automações para pequenas e médias empresas.">
+<title>SH1FT — Sites, sistemas e automações</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=sh1ft-equipe">
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="vendor/ScrollTrigger.min.js"></script>
+<script defer src="vendor/lenis.min.js"></script>
+<script defer src="script.js?v=sh1ft-equipe"></script>
 </head>
-
-<body>
-
-    <!-- Preloader -->
-    <div id="preloader" hidden aria-hidden="true">
-        <div class="logo-container">
-            <div class="percentage" id="loading-percentage">0%</div>
-            <svg id="shift-svg" viewBox="0 0 618 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <!-- S and H -->
-                <path
-                    d="M83.5937 43.8211C83.0255 38.0919 80.5871 33.6411 76.2784 30.4688C71.9697 27.2964 66.1221 25.7103 58.7358 25.7103C53.7168 25.7103 49.4791 26.4205 46.0227 27.8409C42.5662 29.214 39.9147 31.1317 38.0681 33.5938C36.2689 36.0559 35.3693 38.8495 35.3693 41.9745C35.2746 44.5786 35.8191 46.8514 37.0028 48.7926C38.2339 50.7339 39.9147 52.4148 42.0454 53.8353C44.1761 55.2084 46.6382 56.4157 49.4318 57.4574C52.2253 58.4517 55.2083 59.304 58.3806 60.0142L71.4488 63.1392C77.7935 64.5597 83.6174 66.4536 88.9204 68.8211C94.2234 71.1885 98.8162 74.1004 102.699 77.5568C106.581 81.0133 109.588 85.0853 111.719 89.7728C113.897 94.4603 115.009 99.8343 115.057 105.895C115.009 114.796 112.737 122.514 108.239 129.048C103.788 135.535 97.3484 140.578 88.9204 144.176C80.5397 147.727 70.4308 149.503 58.5937 149.503C46.8513 149.503 36.624 147.704 27.9119 144.105C19.2471 140.507 12.4763 135.18 7.59943 128.125C2.76988 121.023 0.236743 112.24 0 101.775H29.7585C30.0899 106.652 31.4867 110.724 33.9488 113.991C36.4583 117.211 39.7964 119.65 43.963 121.307C48.177 122.917 52.9356 123.722 58.2386 123.722C63.4469 123.722 67.9687 122.964 71.8039 121.449C75.6865 119.934 78.6931 117.827 80.8238 115.128C82.9545 112.429 84.0198 109.328 84.0198 105.824C84.0198 102.557 83.0492 99.8106 81.1079 97.5853C79.214 95.3599 76.4204 93.4659 72.7272 91.9034C69.0814 90.3409 64.607 88.9205 59.3039 87.6421L43.4659 83.6648C31.2026 80.6818 21.5198 76.018 14.4176 69.6733C7.31534 63.3286 3.78787 54.7822 3.83522 44.0341C3.78787 35.2273 6.13162 27.5332 10.8664 20.9517C15.6486 14.3703 22.2064 9.23296 30.5397 5.53977C38.8731 1.84659 48.3428 0 58.9488 0C69.7443 0 79.1666 1.84659 87.2159 5.53977C95.3125 9.23296 101.61 14.3703 106.108 20.9517C110.606 27.5332 112.926 35.1563 113.068 43.8211H83.5937Z"
-                    fill="white" />
-                <path
-                    d="M135.742 147.443V1.98864H166.495V62.0029H228.924V1.98864H259.606V147.443H228.924V87.358H166.495V147.443H135.742Z"
-                    fill="white" />
-
-                <!-- 1 -->
-                <path id="path-1"
-                    d="M351.665 0.24628V145.701L316.637 147.443V31.179H315.785L282.475 52.0597V24.787L318.484 1.98864L351.665 0.24628Z"
-                    fill="white" />
-
-                <!-- F and T Group -->
-                <g id="group-ft">
-                    <path
-                        d="M387.087 145.701V0.24628H483.394V25.6014H417.84V60.2605H477.002V85.6156H417.84V145.701H387.087Z"
-                        fill="white" />
-                    <path d="M498.54 25.6014V0.24628H618V25.6014H573.469V145.701H543.071V25.6014H498.54Z"
-                        fill="white" />
-                </g>
-            </svg>
-        </div>
-    </div>
-
-    <!-- Main Content -->
-    <main id="main-content">
-
-        <!-- Page 1 — White / Editorial -->
-        <section id="page-1" class="page page-white">
-
-            <header class="p1-topbar">
-                <span class="p1-logo">SH1FT®</span>
-                <!-- <button class="p1-nav-link" onclick="scrollTo('page-2')">
-                    Próximo <span class="arr">→</span>
-                </button> -->
+<body id="inicio">
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true"><symbol id="wordmark" viewBox="0 0 242 29"><path fill="none" stroke="currentColor" stroke-width="2.8" d="M29 3H9a6 6 0 0 0 0 12h14a5.5 5.5 0 0 1 0 11H3M58 2v25m29-25v25M58 14h29m28-6 9-5v24m33-24h31m-31 24V15h24m31-12h29m-14.5 0v24"/></symbol></svg>
+<main id="conteudo" tabindex="-1">
+    <section class="fold-track" aria-labelledby="hero-title">
+        <div class="fold-stage">
+            <div class="fold-visual" aria-hidden="true"><div class="fold-frames"></div><div class="fold-canvas"></div></div>
+            <header class="hero-nav shell">
+                <a class="brand" href="#inicio" aria-label="SH1FT, início"><svg aria-hidden="true"><use href="#wordmark"/></svg></a>
+                <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a></nav>
+                <a class="nav-cta" href="#contato">Solicitar orçamento <span aria-hidden="true">↗</span></a>
             </header>
-
-            <div class="p1-hero">
-                <span class="p1-label">[ Preloader ]</span>
-                <h1 class="p1-title">
-                    Design<br><em>em movimento.</em>
-                </h1>
-                <div class="p1-aside">
-                    <p class="p1-aside-label">Sobre</p>
-                    <p class="p1-aside-item">Animação vetorial</p>
-                    <p class="p1-aside-item">Carregamento progressivo</p>
-                    <p class="p1-aside-item">SVG escalável</p>
-                    <p class="p1-aside-item">Zero dependências</p>
+            <div class="hero-copy shell">
+                <h1 id="hero-title">Transforme<br>sua operação.</h1>
+                <div class="hero-bottom">
+                    <p>Sites, sistemas e automações.</p>
+                    <a href="#servicos">Role para explorar <span aria-hidden="true">↓</span></a>
                 </div>
             </div>
-
-            <footer class="p1-bottombar">
-                <p class="p1-desc">
-                    <strong>Sem genéricos.</strong> O preloader como linguagem — está página foi desenvolvida apenas para estudar os conceitos de preLoader
-                </p>
-                <span class="p1-copy">© 2025 SH1FT</span>
-            </footer>
-
-        </section>
-
-        <!-- Page 2 — Dark / Menu -->
-        <section id="page-2" class="page page-dark">
-
-            <header class="p2-topbar">
-                <span class="p2-logo">SH1FT®</span>
-                <!-- <div class="p2-cta">
-                    <button class="p2-btn" onclick="scrollTo('page-1')">← Voltar</button>
-                    <button class="p2-btn-back" aria-label="fechar">✕</button>
-                </div> -->
-            </header>
-
-            <nav class="p2-menu">
-                <div class="p2-menu-item">
-                    <div class="p2-menu-left">
-                        <span class="p2-menu-title">Preloader</span>
-                        <span class="p2-menu-num">(01)</span>
-                    </div>
-                    <span class="p2-menu-arrow"></span>
-                </div>
-                <div class="p2-menu-item">
-                    <div class="p2-menu-left">
-                        <span class="p2-menu-title">Vetorial</span>
-                        <span class="p2-menu-num">(02)</span>
-                    </div>
-                    <span class="p2-menu-arrow"></span>
-                </div>
-                <div class="p2-menu-item">
-                    <div class="p2-menu-left">
-                        <span class="p2-menu-title">Animação</span>
-                        <span class="p2-menu-num">(03)</span>
-                    </div>
-                    <span class="p2-menu-arrow"></span>
-                </div>
-                <div class="p2-menu-item">
-                    <div class="p2-menu-left">
-                        <span class="p2-menu-title">Identidade</span>
-                        <span class="p2-menu-num">(04)</span>
-                    </div>
-                    <span class="p2-menu-arrow"></span>
-                </div>
+            <div class="fold-end shell" aria-hidden="true"><span>Da vitrine<br>à operação.</span></div>
+            <nav class="hero-index" aria-label="Explorar serviços">
+                <div class="shell hero-index-inner"><a href="#sites" data-service="sites">Sites</a><a href="#sistemas" data-service="sistemas">Sistemas</a><a href="#automacoes" data-service="automacoes">Automações</a></div>
             </nav>
+        </div>
+    </section>
 
-            <footer class="p2-bottombar">
-                <div>
-                    <p class="p2-bottom-label">Links ↗</p>
-                    <div class="p2-social-links">
-                        <a href="https://www.linkedin.com/in/nick-makleury/" class="p2-social-link" target="_blank">
-                            LinkedIn ↗
-                        </a>
+    <section id="servicos" class="shell services">
+        <div class="service-tabs" role="tablist" aria-label="Demonstrações de serviços" hidden>
+            <button id="tab-sites" type="button" role="tab" aria-controls="sites" aria-selected="true">Sites e lojas</button>
+            <button id="tab-sistemas" type="button" role="tab" aria-controls="sistemas" aria-selected="false" tabindex="-1">Sistemas</button>
+            <button id="tab-automacoes" type="button" role="tab" aria-controls="automacoes" aria-selected="false" tabindex="-1">Automações</button>
+        </div>
 
-                        <a href="https://github.com/NickMakleury" class="p2-social-link" target="_blank">
-                            GitHub ↗
-                        </a>
+        <article id="sites" class="service-panel">
+            <div class="panel-copy"><h2>Sites e lojas online.</h2><p>Sites, landing pages e e-commerces sob medida.</p><a href="#contato" class="text-link" data-service="sites">Conversar sobre sites e lojas ↗</a></div>
+            <div class="demo shop">
+                <div class="shop-inner">
+                    <div class="shop-copy">
+                        <p class="demo-label">Demonstração de loja online</p>
+                        <h3>SH1FT<br>Soda.</h3>
+                        <p id="shop-variant" class="sr-only" aria-live="polite">Sabor selecionado: Limão</p>
+                        <div class="variants" role="group" aria-label="Sabor da lata">
+                            <button type="button" data-color="verde" aria-pressed="true">Limão</button>
+                            <button type="button" data-color="grafite" aria-pressed="false">Cereja</button>
+                        </div>
+                        <details class="can-nutrition">
+                            <summary>Informação nutricional</summary>
+                            <table id="nutrition-values"><caption>Valores ilustrativos por lata (12 fl oz)</caption><tbody>
+                                <tr><th scope="row">Valor energético</th><td>20 kcal</td></tr><tr><th scope="row">Carboidratos</th><td>6 g</td></tr><tr><th scope="row">Açúcares totais</th><td>4 g</td></tr><tr><th scope="row">Sódio</th><td>0 mg</td></tr>
+                            </tbody></table>
+                        </details>
+                    </div>
+                    <div class="product">
+                        <div class="can" role="img" aria-label="Lata SH1FT Soda de limão">
+                            <img class="can-art can-art-lime" src="assets/fizzi-can/sh1ft-limao-curso.svg?v=1" alt="">
+                            <img class="can-art can-art-cherry" src="assets/fizzi-can/sh1ft-cereja-curso.svg?v=1" alt="">
+                        </div>
                     </div>
                 </div>
-                <span class="p2-copy">© 2026 SH1FT. All rights reserved.</span>
-            </footer>
+            </div>
+        </article>
 
-        </section>
+        <article id="sistemas" class="service-panel">
+            <div class="panel-copy"><h2>Sistemas sob medida.</h2><p>Plataformas e painéis que conectam dados, acessos e tarefas ao fluxo de trabalho da equipe.</p><a href="#contato" class="text-link" data-service="sistemas">Conversar sobre sistemas ↗</a></div>
+            <div class="demo order">
+                <div class="order-stage">
+                    <div class="order-console">
+                        <div class="order-edge" aria-hidden="true"></div>
+                        <p class="demo-label">Gestão de pedidos</p>
+                        <div class="order-heading"><h3>Pedido #1042</h3><span id="order-status" role="status">Recebido</span></div>
+                        <ol class="order-steps" aria-label="Etapas do pedido"><li aria-current="step">Recebido</li><li>Em produção</li><li>Concluído</li></ol>
+                        <div class="order-note" aria-hidden="true" hidden>
+                            <span class="order-note-label">Nota interna <span>· Simulação</span></span>
+                            <span class="order-note-line"><span class="order-note-text"></span><span class="order-caret"></span></span>
+                        </div>
+                        <button class="demo-button" id="order-next" type="button">Avançar pedido →</button>
+                    </div>
+                    <div class="order-cursors" aria-hidden="true">
+                        <span class="order-pointer"><svg viewBox="0 0 20 24"><path d="M2 1 17 13l-7 .6L7 21Z"/></svg><span>Fluxo</span></span>
+                        <span class="order-pointer"><svg viewBox="0 0 20 24"><path d="M2 1 17 13l-7 .6L7 21Z"/></svg><span>Notas</span></span>
+                        <span class="order-pointer"><svg viewBox="0 0 20 24"><path d="M2 1 17 13l-7 .6L7 21Z"/></svg><span>Revisão</span></span>
+                        <span class="order-pointer"><svg viewBox="0 0 20 24"><path d="M2 1 17 13l-7 .6L7 21Z"/></svg><span>Status</span></span>
+                        <span class="order-pointer"><svg viewBox="0 0 20 24"><path d="M2 1 17 13l-7 .6L7 21Z"/></svg><span>Edição</span></span>
+                    </div>
+                </div>
+                <div class="order-motion-controls">
+                    <button class="order-replay" type="button" hidden>Rever montagem ↻</button>
+                    <button class="order-replay order-pause" type="button" hidden>Pausar animação</button>
+                </div>
+            </div>
+        </article>
 
-    </main>
+        <article id="automacoes" class="service-panel">
+            <div class="panel-copy"><h2>Veja como<br>funciona.</h2><h3>Automações e consultoria.</h3><p>Conecte as ferramentas que você já usa e tire tarefas repetitivas da rotina da sua equipe.</p><a href="#contato" class="text-link" data-service="automacoes">Conversar sobre automações ↗</a></div>
+            <div class="demo flow"><p class="demo-label">Demonstração · Fluxo de atendimento</p>
+                <div class="flow-map"><svg viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true"><path class="flow-line" d="M100 15H500"/><path class="flow-signal" pathLength="1" d="M100 15H500"/></svg>
+                    <ol><li><span></span>Receber pedido</li><li><span></span>Registrar dados</li><li><span></span>Avisar a equipe</li></ol>
+                </div>
+                <div class="flow-actions"><button class="demo-button" id="flow-run" type="button">Executar simulação <span aria-hidden="true">→</span></button><p id="flow-status" role="status">Pronto para executar.</p></div>
+            </div>
+        </article>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="project" id="projetos">
+        <div class="shell project-inner">
+            <div class="project-copy"><p class="eyebrow">Projeto selecionado</p><h2>nota<span>A</span></h2><p class="project-line">Um ambiente para cada papel.</p><p>Design e desenvolvimento web da plataforma.</p></div>
+            <div class="project-visual" aria-hidden="true"><div class="project-frames"><i></i><i></i><i></i></div></div>
+        </div>
+    </section>
+
+    <section class="shell studio" id="estudio">
+        <div><h2>Da primeira conversa ao suporte.</h2><p class="stack">PHP, JavaScript, HTML5, CSS3, bancos de dados relacionais e deploy em nuvem com Vercel.</p></div>
+        <div class="commitments">
+            <article><h3>Segurança e LGPD</h3><p>Criptografia, controle de acesso e tratamento de dados conforme os requisitos do projeto.</p></article>
+            <article><h3>Confidencialidade</h3><p>Um NDA protege a ideia, o código e os dados da sua empresa.</p></article>
+            <article><h3>Suporte contínuo</h3><p>Entregamos o projeto configurado, com opção de hospedagem, manutenção e suporte com SLA.</p></article>
+        </div>
+    </section>
+
+    <section class="contact" id="contato">
+        <div class="shell contact-inner"><h2>O que vamos construir?</h2><div><a class="contact-button" id="quote" href="mailto:contato@sh1ft.com.br?subject=Or%C3%A7amento%20SH1FT">Solicitar orçamento ↗</a></div></div>
+    </section>
+</main>
+<footer class="shell footer"><a class="brand" href="#inicio" aria-label="SH1FT, início"><svg aria-hidden="true"><use href="#wordmark"/></svg></a><a href="mailto:contato@sh1ft.com.br">contato@sh1ft.com.br</a><a href="#inicio">Voltar ao topo ↑</a></footer>
 </body>
-
 </html>
