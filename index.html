@@ -9,11 +9,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=sh1ft-equipe">
+<link rel="stylesheet" href="style.css?v=sh1ft-machine">
 <script defer src="vendor/gsap.min.js"></script>
 <script defer src="vendor/ScrollTrigger.min.js"></script>
 <script defer src="vendor/lenis.min.js"></script>
-<script defer src="script.js?v=sh1ft-equipe"></script>
+<script defer src="script.js?v=sh1ft-machine"></script>
 </head>
 <body id="inicio">
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -79,11 +79,27 @@
 
         <article id="sistemas" class="service-panel">
             <div class="panel-copy"><h2>Sistemas sob medida.</h2><p>Plataformas e painéis que conectam dados, acessos e tarefas ao fluxo de trabalho da equipe.</p><a href="#contato" class="text-link" data-service="sistemas">Conversar sobre sistemas ↗</a></div>
+            <div class="machine-section">
+                <div class="machine-top"><span>SH1FT</span><span>Sistemas sob medida</span></div>
+                <div class="machine-copy"><h3>Tudo.<br>Em um<br>sistema.</h3></div>
+                <div class="machine-viewport" role="img" aria-label="Estrutura metálica 3D com painel de pedidos, gráfico e gaveta de estoque articulados">
+                    <img class="machine-fallback" src="assets/systems-concept.png" alt="Conceito visual de um sistema modular com estrutura metálica e núcleo verde">
+                    <p class="machine-status" role="status">Preparando o sistema 3D…</p>
+                </div>
+                <div class="machine-actions">
+                    <button class="machine-toggle" type="button" aria-expanded="true" hidden><span>Fechar o sistema</span> ↗</button>
+                    <p>Role para explorar</p>
+                </div>
+            </div>
+        </article>
+
+        <article id="automacoes" class="service-panel">
+            <div class="panel-copy"><h2>Automações e consultoria.</h2><p>Conecte as ferramentas que você já usa e tire tarefas repetitivas da rotina da sua equipe.</p><a href="#contato" class="text-link" data-service="automacoes">Conversar sobre automações ↗</a></div>
             <div class="demo order">
                 <div class="order-stage">
                     <div class="order-console">
                         <div class="order-edge" aria-hidden="true"></div>
-                        <p class="demo-label">Gestão de pedidos</p>
+                        <p class="demo-label">Automação de pedidos</p>
                         <div class="order-heading"><h3>Pedido #1042</h3><span id="order-status" role="status">Recebido</span></div>
                         <ol class="order-steps" aria-label="Etapas do pedido"><li aria-current="step">Recebido</li><li>Em produção</li><li>Concluído</li></ol>
                         <div class="order-note" aria-hidden="true" hidden>
@@ -104,16 +120,6 @@
                     <button class="order-replay" type="button" hidden>Rever montagem ↻</button>
                     <button class="order-replay order-pause" type="button" hidden>Pausar animação</button>
                 </div>
-            </div>
-        </article>
-
-        <article id="automacoes" class="service-panel">
-            <div class="panel-copy"><h2>Veja como<br>funciona.</h2><h3>Automações e consultoria.</h3><p>Conecte as ferramentas que você já usa e tire tarefas repetitivas da rotina da sua equipe.</p><a href="#contato" class="text-link" data-service="automacoes">Conversar sobre automações ↗</a></div>
-            <div class="demo flow"><p class="demo-label">Demonstração · Fluxo de atendimento</p>
-                <div class="flow-map"><svg viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true"><path class="flow-line" d="M100 15H500"/><path class="flow-signal" pathLength="1" d="M100 15H500"/></svg>
-                    <ol><li><span></span>Receber pedido</li><li><span></span>Registrar dados</li><li><span></span>Avisar a equipe</li></ol>
-                </div>
-                <div class="flow-actions"><button class="demo-button" id="flow-run" type="button">Executar simulação <span aria-hidden="true">→</span></button><p id="flow-status" role="status">Pronto para executar.</p></div>
             </div>
         </article>
     </section>

@@ -287,32 +287,19 @@
         observer.observe(stage);
     }
 
-    const flow = [...document.querySelectorAll('.flow-map li')];
-    const signal = document.querySelector('.flow-signal');
-    const run = document.getElementById('flow-run');
-    const flowStatus = document.getElementById('flow-status');
-    const complete = () => {
-        flowStatus.textContent = 'Simulação concluída.';
-        run.disabled = false;
-    };
-    run.addEventListener('click', () => {
-        run.disabled = true;
-        flowStatus.textContent = 'Executando simulação…';
-        flow.forEach((step) => step.classList.remove('done'));
-        signal.style.strokeDashoffset = '1';
-        if (!gsap || reduced.matches) {
-            flow.forEach((step) => step.classList.add('done'));
-            signal.style.strokeDashoffset = '0';
-            complete();
-            return;
-        }
-        gsap.timeline({ onComplete: complete })
-            .call(() => flow[0].classList.add('done'))
-            .to(signal, { strokeDashoffset: 0.5, duration: 0.31, ease: 'none' })
-            .call(() => flow[1].classList.add('done'))
-            .to(signal, { strokeDashoffset: 0, duration: 0.31, ease: 'none' })
-            .call(() => flow[2].classList.add('done'));
-    });
+    const machineSection = document.querySelector('.machine-section');
+    let machineStarted = false;
+    const machineObserver = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting || machineStarted) return;
+        machineStarted = true;
+        machineObserver.disconnect();
+        import('./systems-machine.js?v=3')
+            .then(({ mountSystemsMachine }) => mountSystemsMachine(machineSection))
+            .catch(() => {
+                machineSection.querySelector('.machine-status').textContent = 'Conceito visual do sistema';
+            });
+    }, { rootMargin: '150px' });
+    machineObserver.observe(machineSection);
 
     if (!gsap || !ScrollTrigger) return;
     gsap.registerPlugin(ScrollTrigger);
